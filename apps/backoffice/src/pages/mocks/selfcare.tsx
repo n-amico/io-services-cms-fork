@@ -25,7 +25,7 @@ import {
 
 /** This is a mock page, for development purpose only */
 export default function Selfcare() {
-  const [ciaone, setCurrentMockIdentityToken] =
+  const [currentMockIdentityToken, setCurrentMockIdentityToken] =
     useState<string>(aMockedIdentityToken);
 
   const handleChange = (event: SelectChangeEvent<any>) =>
@@ -61,7 +61,7 @@ export default function Selfcare() {
                   defaultValue={aMockedIdentityToken}
                   onChange={handleChange}
                   size="small"
-                  value={ciaone}
+                  value={currentMockIdentityToken}
                 >
                   <MenuItem value={aMockedIdentityToken}>
                     Amministratore
@@ -82,7 +82,7 @@ export default function Selfcare() {
               <NextLink
                 href={`${
                   getConfiguration().BACK_OFFICE_LOGIN_PATH
-                }#token=${ciaone}`}
+                }#token=${currentMockIdentityToken}`}
                 passHref
               >
                 <Button endIcon={<ArrowForward />} variant="outlined">
